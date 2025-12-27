@@ -1,0 +1,3 @@
+This project is a console-based implementation of the classic Connect Four game written in C++. The program uses object-oriented design to manage game state, player turns, and board logic. The game board is dynamically stored using STL vectors, allowing flexible dimensions and efficient state updates.
+
+Core functionality includes robust input validation, turn-based control flow, and comprehensive win-detection algorithms that check horizontal, vertical, and diagonal conditions. The project emphasizes clean logic, boundary checking, and structured debugging to ensure reliable gameplay and correct handling of edge cases.
